@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gabriel Benedict — Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Syne:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css" />
+ 
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-avatar">
+  <img src="profile.jpg" alt="Gabriel Benedict" 
+    style="width:100%; height:100%; object-fit:cover; border-radius:50%;" />
+</div>
+  <div class="sidebar-name">Gabriel Benedict</div>
+  <div class="sidebar-title">Developer & Designer</div>
+  <div class="sidebar-course">BSIT Student</div>
+  <div class="sidebar-divider"></div>
+  <nav class="nav-links">
+    <a href="#hero"       class="nav-link active"><span class="nav-num">01</span> Home</a>
+    <a href="#about"      class="nav-link"><span class="nav-num">02</span> About</a>
+    <a href="#projects"   class="nav-link"><span class="nav-num">03</span> Projects</a>
+    <a href="#experience" class="nav-link"><span class="nav-num">04</span> Experience</a>
+    <a href="#skills"     class="nav-link"><span class="nav-num">05</span> Skills</a>
+    <a href="#contact"    class="nav-link"><span class="nav-num">06</span> Contact</a>
+  </nav>
+  
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- HERO -->
+  <section id="hero">
+    <h1 class="hero-headline">
+      Building Things<br>
+      in the <span class="glow-text">Dark.</span><br>
+      <span class="crimson-text">Beautifully.</span>
+    </h1>
+    <p class="hero-sub">I'm a BSIT student with a deep obsession for clean code and thoughtful interfaces. I build digital experiences that are precise and intentional.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-violet">View Projects</a>
+      <a href="#contact" class="btn-ghost">Get in Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">2nd</div>
+        <div class="stat-label">Year BSIT</div>
+      </div>
+      <div>
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div>
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Hours Debugging</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">About Me</div>
+    <h2 class="section-title">Curious by Nature,<br>Precise by Practice.</h2>
+    <div class="violet-line"></div>
+    <div class="about-grid">
+      <div>
+        <div class="about-text">
+          <p>I'm Gabriel Benedict, a BSIT student driven by a deep curiosity about how technology and design intersect. I believe the best software isn't just functional, it feels captivating.</p>
+          <p>From building web applications to designing systems that scale, I approach every project with patience and an eye for the details others miss.</p>
+          <p>Outside of coding I listen to music, do physical activities, and ponder on trivial things..</p>
+        </div>
+        <div class="skill-tags" style="margin-top:1.5rem">
+          <span class="tag">Web Dev</span>
+          <span class="tag">UI Design</span>
+          <span class="tag">Databases</span>
+          <span class="tag">Networking</span>
+          <span class="tag">Systems Analysis</span>
+          <span class="tag">Problem Solving</span>
+        </div>
+      </div>
+      <div class="about-highlights">
+        <div class="highlight-card">
+          <div class="highlight-sym">◈</div>
+          <div class="highlight-title">My Approach</div>
+          <div class="highlight-desc">Every line of code is a decision. I write with intention and refactor without mercy.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-sym">✦</div>
+          <div class="highlight-title">Design Sensibility</div>
+          <div class="highlight-desc">I'm drawn to interfaces that feel quiet and confident; where what's removed matters as much as what stays.</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-sym">◎</div>
+          <div class="highlight-title">Always Learning</div>
+          <div class="highlight-desc">BSIT gave me structure. Curiosity gives me everything else. </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-title">Projects.</h2>
+    <div class="violet-line"></div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-badge">Web App · 2025</div>
+        <div class="project-name">Blue Quest: An Interactive Gamified Learning Platform</div>
+        <div class="project-desc">A gamified learning platform designed to engage students through interactive challenges and real-time feedback. Targeting SDG:14 Life Below Water.</div>
+        <div class="project-stack">
+          <span class="stack-pill">Laravel/PHP</span>
+          <span class="stack-pill">MySQL</span>
+          <span class="stack-pill">CSS</span>
+          <span class="stack-pill">Vue</span>
+        </div>
+       
+      </div>
+      <div class="project-card">
+        <div class="project-badge">System · 2026</div>
+        <div class="project-name">SchedWise: A School Scheduling System</div>
+        <div class="project-desc">A comprehensive school scheduling system designed to streamline the allocation of resources and minimize conflicts in academic planning. Using Branch and Bound Algorithm.</div>
+        <div class="project-stack">
+          <span class="stack-pill">Java</span>
+        </div>
+        
+      </div>
+      <div class="project-card">
+        <div class="project-badge">System · 2026</div>
+        <div class="project-name">Student Enrollment and Academic Monitoring System</div>
+        <div class="project-desc">A system designed to manage student enrollment and monitor academic progress. Features include real-time data updates and comprehensive reporting.</div>
+        <div class="project-stack">
+          <span class="stack-pill">MySQL</span>
+          <span class="stack-pill">HTML</span>
+          <span class="stack-pill">CSS</span>
+        </div>
+        
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">Background</div>
+    <h2 class="section-title">Experience.</h2>
+    <div class="violet-line"></div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2023 – Present</div>
+        <div class="timeline-role">Web Developer/Consultant</div>
+        <div class="timeline-company">Independent / Remote</div>
+        <div class="timeline-desc">Building small websites and internal tools for Personal Projects. Handling design and development — mostly HTML, CSS, and PHP.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2024</div>
+        <div class="timeline-role">New Nexus Energy - Hackathon Event Registrant</div>
+        <div class="timeline-company">Pryce Tower — Bajada,Davao City</div>
+        <div class="timeline-desc">Participated in the New Nexus Energy hackathon event, collaborating with a team to develop a innovative solution for renewable energy challenges.</div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2023 – Present</div>
+        <div class="timeline-role">BSIT Student</div>
+        <div class="timeline-company">Davao Del Norte State College — Panabo City</div>
+        <div class="timeline-desc">Currently pursuing a Bachelor of Science in Information Technology. Core subjects include data structures and algorithms, database management, networking, and web development.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">Expertise</div>
+    <h2 class="section-title">Skills.</h2>
+    <div class="violet-line"></div>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-group-label">Languages</div>
+        <div class="skill-item"><span class="skill-name">Java</span><div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">PHP</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+        
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Tools & Frameworks</div>
+        <div class="skill-item"><span class="skill-name">CSS & HTML</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">MySQL</span><div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Laravel</span><div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div></div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-label">Design & Concepts</div>
+        <div class="skill-item"><span class="skill-name">UI Design</span><div class="skill-bar"><div class="skill-fill" style="width:74%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Systems Analysis</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Networking Basics</span><div class="skill-bar"><div class="skill-fill" style="width:62%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">Let's Talk</div>
+    <h2 class="section-title">Get in Touch.</h2>
+    <div class="violet-line"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="contact-intro">Open to collaborations, freelance work, and interesting conversations. I reply within 24 hours, usually much faster.</p>
+        <div class="contact-row">
+          <div class="contact-icon">✉</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-val">gabbenedict0906@email.com</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-val">Davao City, Philippines</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">⚡</div>
+          <div>
+            <div class="contact-label">Status</div>
+            <div class="contact-val">Open to freelance & collabs</div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+</main>
+
+
+</body>
+</html>
